@@ -1,0 +1,12 @@
+RATES = dict(A=1200, B=1500, C=1800, D=2200)
+TOTAL, BASIC, PAIR, BORROWER = 5000000, 1000000, 50000, 1000000
+MIN_LOAN, MAX_LOAN, UNIT = 25000, 500000, 1000
+MIN_TERM, MAX_TERM = 6, 36
+EXPIRY, IDLE, GRACE, DEFAULT = 7, 30, 7, 90
+ORIGINATION, SERVICE, LATE, AGENT = 200, 100, 200, 2000
+MIN_LATE = 500
+
+
+def require(condition, rule, reason):
+    if not condition:
+        raise ValueError(f"BR-{rule:02} {reason}")
